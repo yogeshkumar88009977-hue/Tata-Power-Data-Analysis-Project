@@ -30,3 +30,15 @@ It aims to transform raw data into meaningful business insights to support bette
 - Financial Analysis
 - ROI Analysis
 - Business Problem Solving
+- Tata-Power-Data-Analysis-Project/
+│
+├── README.md
+├── Agenda
+│
+├── Dataset/
+│   ├── charging_sessions.csv
+│   ├── charging_stations.csv
+│   ├── customers.csv
+│   ├── districts.csv
+│   ├── roi_bengaluru_districts.csv
+│   └── data_dictionary_Tata_Power.txt
