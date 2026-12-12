@@ -1,1 +1,1 @@
-# Tata-Power-Data-Analysis-Project
+# SQL-Swiggy-Data-Analysis-Project
