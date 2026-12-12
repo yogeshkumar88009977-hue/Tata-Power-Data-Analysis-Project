@@ -1,17 +1,8 @@
 Milestone Project - 1
 Tata Power - Wikipedia
 
-You are working as a Data Analyst at Tata Power and you have been tasked with evaluating the performance, profitability, and expansion potential of electric vehicle charging infrastructure across districts. The objective is to combine operational data, customer usage, and financial ROI metrics to guide investment decisions, optimize station performance, and identify high-potential locations for future expansion.
-
-
-You are required to build an Excel dashboard with 3 to 4 pages that will be used by senior management, strategy teams, and operations managers to make decisions related to expansion, pricing, and infrastructure investment.
-
-Dataset Link: (below milestone 1)
-
 Page 1: Business and Usage Overview
-Problems to address:
-
- 
+Problems to address: 
 
 How is charging demand evolving over time
 Are stations able to handle growing demand
